@@ -1,0 +1,17 @@
+# ESP-IDF
+build/
+managed_components/
+sdkconfig.old
+
+# Local settings
+secrets.h
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# AWS IoT device certificate
+main/certs/client.crt
+main/certs/client.key
